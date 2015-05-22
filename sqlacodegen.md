@@ -1,0 +1,3 @@
+# sqlacodegen
+
+pip install sqlacodegen
