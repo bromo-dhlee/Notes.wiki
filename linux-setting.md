@@ -17,7 +17,7 @@ sudo vi /etc/default/locale
  - LANG="ko_KR.UTF-8"
  - LANGUAGE="ko_KR:ko:en_US:en"
 
-ubuntu@ubuntu-VirtualBox:~$ sudo dpkg-reconfigure locales
+sudo dpkg-reconfigure locales
 
 # Build-essential 설치
 sudo apt-get -y install git curl build-essential openssl libssl-dev python-software-properties python g++ make
