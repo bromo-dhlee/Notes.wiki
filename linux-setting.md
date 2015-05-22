@@ -1,7 +1,16 @@
 
 apt-get install openssh-server
 
-# vim
+# vim config
+colorscheme torte
+set tabstop=4
+set expandtab
+set hlsearch
+set shiftwidth=4
+set ai
+set novisualbell
+set vb t_vb=
+
 # screen
 
 # 시스템 업데이트
