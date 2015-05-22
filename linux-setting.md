@@ -1,8 +1,8 @@
 
 apt-get install openssh-server
 
-vim
-screen
+# vim
+# screen
 
 # 시스템 업데이트
 ubuntu@ubuntu-VirtualBox:~$ sudo apt-get update
