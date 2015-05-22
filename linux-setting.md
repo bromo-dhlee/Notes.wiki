@@ -2,6 +2,7 @@
 apt-get install openssh-server
 
 # vim config
+
 colorscheme torte
 set tabstop=4
 set expandtab
