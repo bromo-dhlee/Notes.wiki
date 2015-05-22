@@ -14,8 +14,8 @@ sudo apt-get update
 sudo apt-get install language-pack-ko language-pack-ko-base -y
 
 sudo vi /etc/default/locale
-  LANG="ko_KR.UTF-8"
-  LANGUAGE="ko_KR:ko:en_US:en"
+ - LANG="ko_KR.UTF-8"
+ - LANGUAGE="ko_KR:ko:en_US:en"
 
 ubuntu@ubuntu-VirtualBox:~$ sudo dpkg-reconfigure locales
 
