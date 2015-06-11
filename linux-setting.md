@@ -2,6 +2,8 @@
 
  apt-get install openssh-server
 
+ sudo apt-get -y install lvm2
+
 # vim config
 
 
