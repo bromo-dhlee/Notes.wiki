@@ -1,0 +1,1 @@
+http://nicesea.tistory.com/entry/vim-sp-readonly-%ED%95%B4%EA%B2%B0%EB%B2%95
