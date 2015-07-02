@@ -43,5 +43,12 @@ sudo npm install -g n
 sudo n stable
 
 
+# grunt 설치
+sudo npm install -g grunt
+
+sudo npm install -g grunt-cli
+
+
+
 
 
