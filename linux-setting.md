@@ -29,3 +29,5 @@ sudo apt-get install -y nginx
 
 # Nodejs 설치
 sudo apt-get -y install nodejs
+
+suod apt-get -y install npm
