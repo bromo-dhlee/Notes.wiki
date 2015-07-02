@@ -37,8 +37,11 @@ suod apt-get -y install npm
 
 # upgrading Nodejs
 sudo npm cache clean -f
+
 sudo npm install -g n
+
 sudo n stable
+
 
 
 
