@@ -27,7 +27,18 @@ sudo apt-get -y install git curl build-essential openssl libssl-dev python-softw
 # Nginx 서버 설치
 sudo apt-get install -y nginx
 
+# bootstrap 설치
+sudo apt-get install -y bootstrap
+
 # Nodejs 설치
 sudo apt-get -y install nodejs
 
 suod apt-get -y install npm
+
+# upgrading Nodejs
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable
+
+
+
