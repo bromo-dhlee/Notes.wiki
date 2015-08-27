@@ -154,3 +154,13 @@ root@root:~$ sudo nano /etc/rc.local
 svnserve -d -r /home/svn
  
 exit 0
+
+
+
+
+
+# 비밀번호를 평문으로 저장하겠습니까 (yes/no)? 에서 yes나 y를 눌러도 넘어가지 않을때... 
+ '예' 를 입력.. 
+
+
+
