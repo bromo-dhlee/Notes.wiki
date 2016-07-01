@@ -1,2 +1,3 @@
  * install
-    - sudo apt-get install oracle-java8-installer
+   - sudo apt-get update
+   - sudo apt-get install oracle-java8-installer
