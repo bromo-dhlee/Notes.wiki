@@ -2,13 +2,12 @@
 
 sudo apt-get install mysql-server-5.6
 
+sudo vi /etc/mysql/my.cnf
+bind-adress = 0.0.0.0
+
 mysql -uroot -p
 
 netstat -nlt
-
-sudo vi /etc/mysql/my.cnf
-
-bind-adress = 0.0.0.0
 
 make sure /etc/hosts.allow and hosts.deny is accessable 
 
