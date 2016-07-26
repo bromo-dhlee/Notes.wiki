@@ -8,5 +8,4 @@
 
 
 * javax.net.ssl.SSLProtocolException: handshake alert: unrecognized_name problem
-
-- 자바 실행 옵션에  -Djsse.enableSNIExtension=false 추가하면 된다.
+자바 실행 옵션에  -Djsse.enableSNIExtension=false 추가하면 된다.
