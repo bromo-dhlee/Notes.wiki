@@ -26,78 +26,6 @@ root@root:~$ svnadmin create --fs-type fsfs /home/svn/dev
 신규로 생성한 저장소 내에는 읽기/쓰기 권한을 비롯한 여러 가지 선택 사항을 설정할 수 있는 설정 파일이 존재한다.
 설정 파일은 저장소 폴더 내의 "conf" 파일 내에 있다.
 
-?
-1
-2
-3
-4
-5
-6
-7
-root@root:/home/svn/dev/conf$ ls -al
-total 12
-drwxr-xr-x 2 root root   51 11월 26 01:40 .
-drwxr-xr-x 6 root root   80 12월 14  2011 ..
--rw-r--r-- 1 root root 1080 12월 14  2011 authz
--rw-r--r-- 1 root root  321 11월 26 01:40 passwd
--rw-r--r-- 1 root root 2277 12월 14  2011 svnserve.conf
-
-3개의 파일 중 "svnserve.conf" 파일이 현재 저장소에 대한 설정 파일이다.
-기본적으로 설정 파일에서는 저장소에 대한 접근 권한을 부여하는 방식을 설정하면 된다.
-
-접근 권한 관련 설정 항목은 다음의 4가지 항목이 있다.
-
-anon-access: 익명(anonymous) 사용자의 접근, none(금지, 기본값), read(읽기만 가능), write(읽기/쓰기 가능)로 설정 가능
-auth-access: 인증한 사용자의 접근, 옵션은 "anon-access"와 동일
-password-db: 저장소 사용자 계정 설정 파일 이름, 기본값은 passwd
-authz-db: 저장소 사용자 그룹 및 권한 설정 파일 이름, 기본값은 authz
-
-"password-db"와 "authz-db"는 필요할 경우 주석("#")을 해제하고,
-"anon-access"와 "auth-access"는 필요에 따라 적절히 설정한다. (아래 참고)
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-...
-anon-access = none
-auth-access = write
-...
-password-db = passwd
-...
-# authz-db = authz
-...
-
-사용자 계정을 설정하기 위해 같은 디렉토리의 "passwd" 파일을 편집한다.
-아래의 예제는 아이디 "gildong", 비밀번호 "hong1234"를 가지는 사용자 계정을 생성한 예시이다.
-
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-root@root:/home/svn/dev/conf$ sudo nano passwd
- 
-### This file is an example password file for svnserve.
-### Its format is similar to that of svnserve.conf. As shown in the
-### example below it contains one section labelled [users].
-### The name and password for each user follow, one account per line.
- 
-[users]
-# sally = sallyssecret
-gildong = hong1234
-
 
 3. Subversion 데몬의 실행
 
@@ -113,27 +41,6 @@ root@root:~$ sudo svnserve -d -r /home/svn
 
 명령어 "svnserve -d -r /home/site/svn"를 "/etc/rc.local" 파일 하단에 추가한다.
 
-?
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
 root@root:~$ sudo nano /etc/rc.local
  
 #!/bin/sh -e
