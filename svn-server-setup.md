@@ -63,6 +63,9 @@ svnserve -d -r /home/svn
 exit 0
 
 
+# svn ingore
+
+svn propedit svn:ignore .
 
 
 
