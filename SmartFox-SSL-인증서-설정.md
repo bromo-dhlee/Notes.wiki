@@ -1,1 +1,1 @@
-lib/jett/start.d/ssl.ini
+lib/jett/start.d/ssl.ini 에 키 및 비번 설정
