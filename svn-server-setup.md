@@ -74,3 +74,8 @@ svn propedit svn:ignore .
 
 
 
+# log 보기 허가
+
+svnserver.conf파일에
+
+anon-access = none 추가
